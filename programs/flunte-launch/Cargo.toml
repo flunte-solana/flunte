@@ -1,0 +1,30 @@
+[package]
+name = "flunte-launch"
+version = "0.1.0"
+description = "On-chain guard and public registry for Flunte token launches on Meteora DBC"
+edition = "2021"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "flunte_launch"
+
+[features]
+default = []
+anchor-debug = []
+cpi = ["no-entrypoint"]
+custom-heap = []
+custom-panic = []
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+
+[dependencies]
+anchor-lang = "=1.2.2"
+anchor-spl = { version = "=1.2.2", features = ["metadata"] }
+bytemuck = { version = "1.21", features = ["derive", "min_const_generics"] }
+solana-instructions-sysvar = "3"
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }
