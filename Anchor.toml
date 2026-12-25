@@ -1,0 +1,17 @@
+[toolchain]
+anchor_version = "1.2.2"
+solana_version = "4.1.2"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+flunte_launch = "3wezAmPr9xneUWBS5fJ9eEeTtCheyzvD4v7oN5jiLTrb"
+
+[programs.devnet]
+flunte_launch = "3wezAmPr9xneUWBS5fJ9eEeTtCheyzvD4v7oN5jiLTrb"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
