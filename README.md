@@ -10,7 +10,7 @@ Safer memecoin launches on Solana, with protections anyone can verify on-chain.
 
 ## Our mission
 
-Make the memecoin industry far more legitimate and credible than it is today, and give it a better image.
+Make memecoin trading as safe as possible. A better reputation for memecoins can only follow from better protection for the people who trade them.
 
 In concrete terms: **drastically reduce the risk of scams and rugpulls.** We want to build, step by step, an environment where memecoin traders can trade with as much peace of mind as possible. Speculation is still risky, and no tool can remove that.
 
@@ -33,7 +33,7 @@ Phase 1 lets us:
 
 ## Built-in protections
 
-A written rule can be broken. So whenever we can, we make the risk technically impossible instead.
+A written rule can be broken. So whenever we can, we enforce the rule on-chain instead.
 
 Usually, a token is created first and traders have to work out afterwards whether it is safe. With Flunte, the rules are checked **before the token exists**: if a launch breaks one of them, our on-chain program refuses to create the token. This also applies to us.
 
@@ -65,7 +65,7 @@ The curve and the pool run on [Meteora](https://docs.meteora.ag), which keeps 20
 
 ## Phase 2: our own launchpad
 
-Once we have enough budget, we will build our own launchpad and trading terminal to compete with the largest platforms, such as pump.fun, while making everything as safe as we can.
+Once we have enough budget, we will build our own launchpad and trading terminal, open to other creators, while making everything as safe as we can.
 
 - **AI detection:** it analyses the tokens created on our launchpad (snipers, past transactions of the wallets involved, recurring patterns) and marks suspicious coins as suspect. The goal is to make rugpulls far harder and more expensive.
 - **ID-verified badge:** creators can choose to go through KYC and get a badge, as an extra layer of safety.
