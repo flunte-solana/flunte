@@ -6,7 +6,7 @@
 
 Safer memecoin launches on Solana, with protections anyone can verify on-chain.
 
-**Status: work in progress.** Our launch program is written, open-source and tested on Solana's test network (devnet). It has not been audited yet, and no token has been launched on mainnet yet. This repository holds our safeguards and the launch code, and will hold the launch reports.
+**Status: work in progress.** Our launch program is written, open-source and tested on Solana's test network (devnet). It has not been audited yet, and no token has been launched on mainnet yet. This repository holds our safeguards and the launch code.
 
 ## Our mission
 
@@ -60,7 +60,6 @@ The curve and the pool run on [Meteora](https://docs.meteora.ag), which keeps 20
 
 - 0% of the supply held by developer or company wallets. We publish these wallets.
 - A launch card before trading starts: wallets involved, authority status, settings and how to verify them.
-- A follow-up report 1 hour and 24 hours after launch, including holder concentration. Failures are disclosed.
 - No promises of returns, no fake urgency, and paid partnerships labelled as paid.
 
 ## Phase 2: our own launchpad
